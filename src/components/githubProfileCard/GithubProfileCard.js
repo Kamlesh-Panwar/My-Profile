@@ -43,7 +43,7 @@ export default function GithubProfileCard({ prof }) {
           </div>
           <div className="image-content-profile">
             <img
-              src={prof.avatarUrl}
+              src={require("./KP_Image.png")}
               alt={prof.name}
               className="profile-image"
             />

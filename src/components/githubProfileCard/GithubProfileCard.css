@@ -7,7 +7,7 @@
   height: auto;
   transition: all 0.1s ease-out;
   /* filter: hue-rotate(50deg); */
-  filter: grayscale(80%);
+  /* filter: grayscale(80%); */
 }
 
 .profile-image:hover {
